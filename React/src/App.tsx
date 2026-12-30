@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import Lookup, { DropDownOptions } from 'devextreme-react/lookup';
 import type { LookupTypes } from 'devextreme-react/lookup';
 import DataSource from 'devextreme/data/data_source';
