@@ -6,6 +6,7 @@ import Content from '../LookupContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(Content);
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
     expect(wrapper.find('#container')).toBeTruthy();
   });
 });
